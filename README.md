@@ -68,7 +68,7 @@
 ### 📫 Let's Connect ###
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/guihenriqueporto/">
+  <a href="https://www.linkedin.com/in/guilhermeportodev/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" />
   </a>
   <a href="mailto:guilhermeportosantos1@gmail.com">
